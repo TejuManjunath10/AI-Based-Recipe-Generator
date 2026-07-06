@@ -1,0 +1,6 @@
+{
+  "name": "Plate Planner",
+  "description": "An AI-powered web app to generate recipes from ingredients and track the nutrition of your meals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
